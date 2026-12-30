@@ -199,3 +199,5 @@ nav a:hover { color: #1E7F5C; }
 section { scroll-margin-top: 80px; }
 
 .button { display: inline-block; }
+
+section { padding-top: 32px; padding-bottom: 32px; }
